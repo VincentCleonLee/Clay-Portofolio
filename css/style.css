@@ -1,0 +1,126 @@
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* ===== Gerak "Arsip yang hidup" =====
+       Aturan: konten selalu tampil secara default. Keadaan awal animasi hanya dipasang oleh JavaScript. */
+
+    /* Tirai sebelum intro (otomatis dilepas bila skrip gagal) */
+    html.intro-pending body::before { content: ''; position: fixed; inset: 0; z-index: 90; background: #141210; }
+
+    /* Intro folder */
+    .intro { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; overflow: hidden; cursor: pointer; }
+    .intro-bg { position: absolute; inset: 0; background: #141210; }
+    .intro-folder { position: relative; width: 220px; height: 150px; perspective: 800px; }
+    .intro-back { position: absolute; inset: 0; border-radius: 16px; background: #E9C46A; }
+    .intro-tab { position: absolute; left: 0; top: -18px; width: 92px; height: 30px; border-radius: 12px 12px 0 0; background: #E9C46A; }
+    .intro-photo { position: absolute; left: 72px; top: 22px; width: 76px; height: 94px; padding: 6px 6px 18px; border-radius: 4px; background: #F3EDE2; border: 1px solid #332E29; }
+    .intro-photo span { display: block; width: 100%; height: 100%; border-radius: 2px; background: #27231F; }
+    .intro-flap { position: absolute; left: 0; right: 0; bottom: 0; height: 112px; border-radius: 12px 12px 16px 16px; background: #E9C46A; border: 1px solid rgba(20, 18, 16, 0.2); transform-origin: bottom center; }
+
+    /* Navbar */
+    .site-header > div:first-child { transition: height 0.25s ease; }
+    .site-header.is-compact { margin-bottom: 8px; }
+    .site-header.is-compact > div:first-child { height: var(--nav-compact); }
+    .scroll-progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: #E9C46A; transform: scaleX(0); transform-origin: left; pointer-events: none; }
+    .nav-track { position: relative; }
+    .nav-underline { position: absolute; left: 0; bottom: -6px; width: 100px; height: 2px; background: #E9C46A; transform-origin: left; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); pointer-events: none; }
+    .mobile-nav-link[aria-current="true"] { box-shadow: inset 3px 0 0 #E9C46A; }
+
+    /* Pemisah huruf dan kata: naik dari balik garis */
+    #beranda h1 > span, .word-mask { overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+    .word-mask { display: inline-block; vertical-align: bottom; }
+    .word-mask > span, .letter-char { display: inline-block; }
+
+    /* Nama di Hero: ukuran mengikuti lebar kolom kiri */
+    .hero-identity { container-type: inline-size; }
+    .hero-name { font-size: clamp(3rem, 23cqi, 5.5rem); line-height: 1; letter-spacing: -0.025em; font-weight: 700; }
+
+    /* Folder dan polaroid */
+    .folder-card { perspective: 900px; -webkit-tap-highlight-color: transparent; }
+    .folder-front { transform-origin: bottom center; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .polaroid-peek-left, .polaroid-peek-center, .polaroid-peek-right { transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .polaroid-peek-left { transform: translateY(8px) rotate(-6deg); }
+    .polaroid-peek-center { transform: translateY(4px); }
+    .polaroid-peek-right { transform: translateY(8px) rotate(6deg); }
+    .folder-card:is(:focus-visible, .is-open) .folder-front { transform: rotateX(-22deg) translateY(4px); }
+    .folder-card:is(:focus-visible, .is-open) .polaroid-peek-left { transform: translate(-14px, -26px) rotate(-14deg); }
+    .folder-card:is(:focus-visible, .is-open) .polaroid-peek-center { transform: translateY(-36px) rotate(1deg); }
+    .folder-card:is(:focus-visible, .is-open) .polaroid-peek-right { transform: translate(14px, -26px) rotate(14deg); }
+    @media (hover: hover) {
+      .folder-card:hover .folder-front { transform: rotateX(-22deg) translateY(4px); }
+      .folder-card:hover .polaroid-peek-left { transform: translate(-14px, -26px) rotate(-14deg); }
+      .folder-card:hover .polaroid-peek-center { transform: translateY(-36px) rotate(1deg); }
+      .folder-card:hover .polaroid-peek-right { transform: translate(14px, -26px) rotate(14deg); }
+    }
+
+    /* Galeri */
+    #gallery-modal::backdrop { transition: opacity 0.35s ease; }
+    #gallery-modal > header, #gallery-modal > footer { transition: opacity 0.25s ease; }
+    #gallery-modal { transition: background-color 0.35s ease, border-color 0.35s ease; }
+    #gallery-modal.is-closing { background-color: transparent; border-color: transparent; }
+    #gallery-modal.is-closing::backdrop { opacity: 0; }
+    #gallery-modal.is-closing > header, #gallery-modal.is-closing > footer { opacity: 0; }
+    .flying-photo { position: fixed !important; margin: 0 !important; z-index: 5; pointer-events: none; }
+
+    /* Kartu keahlian */
+    .skill-tile { transition: translate 0.25s ease, border-color 0.25s ease, background-color 0.25s ease; }
+    .skill-tile svg { transition: rotate 0.25s ease; }
+    @media (hover: hover) {
+      .skill-tile:hover { translate: 0 -8px; }
+      .skill-tile:hover svg { rotate: 8deg; }
+    }
+
+    /* Tombol: isi warna dari arah kursor */
+    @property --r { syntax: '<length>'; inherits: false; initial-value: 0px; }
+    .fx-fill {
+      --r: 0px;
+      background-image: radial-gradient(circle at var(--fx, 50%) var(--fy, 50%), var(--fill) var(--r), transparent var(--r));
+      transition: --r 0.25s ease-out, color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, scale 0.15s ease !important;
+    }
+    .fx-fill.fx-fill:hover { background-color: var(--base); }
+    .fx-arrow { transition: translate 0.25s ease; }
+    @media (hover: hover) {
+      .fx-fill:hover { --r: var(--rmax, 400px); }
+      a:hover .fx-arrow, button:hover .fx-arrow { translate: 4px 0; }
+      a:hover .fx-arrow-out, button:hover .fx-arrow-out { translate: 3px -3px; }
+    }
+    .fx-press:active { scale: 0.96 !important; }
+
+    /* Centang "Tersalin" */
+    .copy-check { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+    .copy-check path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: drawCheck 0.4s 0.05s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    @keyframes drawCheck { to { stroke-dashoffset: 0; } }
+
+    /* Potret menyatu dengan latar halaman */
+    .portrait-warm-glow {
+      background: transparent;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after, ::backdrop { transition: none !important; animation: none !important; }
+      .copy-check path { stroke-dashoffset: 0; }
+    }
+  
+
+/* Penyesuaian responsif */
+img,svg,video{max-width:100%}
+/* Tablet: kolom tampilan ringkas dibatasi agar tidak melebar */
+@media (min-width:640px) and (max-width:1023px){
+  #app main,#app header>div,#app footer{width:100%;max-width:720px;margin-inline:auto}
+}
+/* Laptop kecil: rapatkan navigasi */
+@media (min-width:1024px) and (max-width:1199px){
+  #app header nav{gap:14px}
+  #app header .px-gutter-xl{padding-inline:20px}
+}

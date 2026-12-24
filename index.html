@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clayy — Software Engineering Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  
+  <script src="js/helper.js"></script>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-background text-cream font-body antialiased selection:bg-butter selection:text-on-butter">
+<div id="app"></div>
+<template id="tpl-desktop">
+  <div class="min-h-[1024px] overflow-x-clip flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-40 bg-background/95 border-b border-border">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#beranda" class="font-headline text-headline-sm text-cream tracking-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-butter rounded-sm">
+          <span data-design-text-token="headline-sm">Clay's Portfolio</span>
+        </a>
+
+        <nav aria-label="Main navigation" class="flex items-center gap-gutter-lg">
+          <a href="#beranda" class="font-body text-label-lg text-cream hover:text-butter transition-colors duration-button-fill ease-button-fill">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#tentang" class="font-body text-label-lg text-ink-muted hover:text-cream transition-colors duration-button-fill ease-button-fill">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#keahlian" class="font-body text-label-lg text-ink-muted hover:text-cream transition-colors duration-button-fill ease-button-fill">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#pengalaman" class="font-body text-label-lg text-ink-muted hover:text-cream transition-colors duration-button-fill ease-button-fill">
+            <span data-design-text-token="label-lg">Experience</span>
+          </a>
+          <a href="#proyek" class="font-body text-label-lg text-ink-muted hover:text-cream transition-colors duration-button-fill ease-button-fill">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#kontak" class="font-body text-label-lg text-ink-muted hover:text-cream transition-colors duration-button-fill ease-button-fill">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#kontak" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-2 rounded-full bg-butter text-on-butter font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-butter">
+            <span data-design-text-token="label-lg">CV</span>
+          </a>
+          <!-- COMPONENT: button-outline -->
+          <a href="#proyek" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-2 rounded-full border border-border bg-transparent text-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream hover:border-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream">
+            <span data-design-text-token="label-lg">Portfolio</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO (3 columns, one screen height) -->
+      <section id="beranda" class="border-b border-border">
+        <div class="max-w-7xl mx-auto px-page-mobile md:px-gutter-xl lg:min-h-[calc(1024px-80px)] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.05fr_1fr_1fr] gap-gutter-lg lg:gap-y-gutter-xl lg:gap-x-[48px] items-end pt-gutter-lg md:pt-gutter-xl" data-stitch-vh="min-h-[calc(1024px-80px)]===min-h-[calc(100vh-80px)]">
+
+          <!-- Left Column -->
+          <div class="min-w-0 flex flex-col justify-center self-center md:pb-gutter-xl gap-gutter-lg">
+            <div class="hero-identity flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase tracking-widest text-butter" data-design-text-token="label-md">HELLO, I'M</span>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="hero-name font-display text-cream py-gutter-xs" aria-label="Vincent Cleon Lee">
+                <span class="block whitespace-nowrap"><span class="letter-char">V</span><span class="letter-char">i</span><span class="letter-char">n</span><span class="letter-char">c</span><span class="letter-char">e</span><span class="letter-char">n</span><span class="letter-char">t</span></span>
+                <span class="block whitespace-nowrap"><span class="letter-char">C</span><span class="letter-char">l</span><span class="letter-char">e</span><span class="letter-char">o</span><span class="letter-char">n</span></span>
+                <span class="block whitespace-nowrap"><span class="letter-char">L</span><span class="letter-char">e</span><span class="letter-char">e</span></span>
+              </h1>
+              <p class="font-body text-title-md text-ink-muted pt-gutter-xs" data-design-text-token="title-md">Clayy • Software Engineering Student • UKSW</p>
+            </div>
+
+            <!-- Action Buttons (Row 1: Tentang Saya + CV, Row 2: Portofolio) -->
+            <div class="flex flex-col items-start gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <!-- COMPONENT: button-secondary -->
+                <a href="#tentang" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-lg py-2.5 rounded-full bg-cream text-on-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-butter hover:text-on-butter focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream">
+                  <span data-design-text-token="label-lg">About Me</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+                <!-- COMPONENT: button-primary -->
+                <a href="#kontak" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-lg py-2.5 rounded-full bg-butter text-on-butter font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-butter">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+                  <span data-design-text-token="label-lg">CV</span>
+                </a>
+              </div>
+              <!-- COMPONENT: button-outline -->
+              <a href="#proyek" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-lg py-2.5 rounded-full border border-border bg-transparent text-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream hover:border-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work_outline</span>
+                <span data-design-text-token="label-lg">Portfolio</span>
+              </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="flex items-center gap-gutter-xl pt-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-headline text-headline-md text-cream tabular-nums" data-design-text-token="headline-md"><span data-count-ipk="3.95">3,95</span> <span class="font-body text-body-sm text-ink-muted">/ 4,00</span></span>
+                <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">GPA</span>
+              </div>
+              <div class="w-px h-10 bg-border" aria-hidden="true"></div>
+              <div class="flex flex-col">
+                <span class="font-headline text-headline-md text-cream tabular-nums" data-count-target="1" data-design-text-token="headline-md">1</span>
+                <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">PROJECTS</span>
+              </div>
+            </div>
+
+            <!-- Socials & Location -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Connect:</span>
+                <a href="https://www.linkedin.com/in/vincentcleonlee" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Vincent Cleon Lee" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-surface text-cream hover:bg-butter hover:text-on-butter hover:border-butter transition-colors duration-button-fill">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </a>
+                <a href="#kontak" aria-label="Instagram Clayy" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-surface text-cream hover:bg-terracotta hover:text-on-terracotta hover:border-terracotta transition-colors duration-button-fill">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+                </a>
+              </div>
+
+              <div class="inline-flex items-center gap-gutter-xs text-ink-muted">
+                <span class="material-symbols-outlined text-[18px] text-terracotta" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">City</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center Column: Circular Portrait -->
+          <div class="min-w-0 order-first md:order-none flex flex-col justify-center items-center relative self-stretch">
+            <div class="portrait-warm-glow absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+            <div class="relative z-10 aspect-square w-[280px] md:w-[320px] lg:w-[360px] rounded-full overflow-hidden border-4 border-background shadow-none">
+              <img src="assets/images/clayy-profile.jpg" alt="Portrait of Vincent Cleon Lee" class="w-full h-full object-cover object-center" loading="eager">
+            </div>
+          </div>
+
+          <!-- Right Column: Spesialisasi Panel -->
+          <div class="min-w-0 md:col-span-2 lg:col-span-1 flex flex-col justify-center self-center py-gutter-lg lg:pt-0 lg:pb-gutter-xl">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface border border-border p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-1 rounded-full bg-background border border-border font-label text-label-sm uppercase tracking-widest text-butter" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">code</span>
+                  <span>SPECIALIZATION</span>
+                </span>
+                <h2 class="font-headline text-headline-md text-cream pt-gutter-xs" data-design-text-token="headline-md">Main Focus</h2>
+                <p class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Learning to build websites and applications.</p>
+              </header>
+
+              <div class="flex flex-col md:grid md:grid-cols-3 lg:flex gap-gutter-sm">
+                <div class="rounded-lg bg-background border border-border p-gutter-md flex items-center gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-surface border border-border flex items-center justify-center shrink-0 text-butter">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">web</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-cream" data-design-text-token="label-lg">Frontend</span>
+                    <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">HTML, CSS, JavaScript</span>
+                  </div>
+                </div>
+
+                <div class="rounded-lg bg-background border border-border p-gutter-md flex items-center gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-surface border border-border flex items-center justify-center shrink-0 text-terracotta">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dns</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-cream" data-design-text-token="label-lg">Backend</span>
+                    <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">PHP</span>
+                  </div>
+                </div>
+
+                <div class="rounded-lg bg-background border border-border p-gutter-md flex items-center gap-gutter-md">
+                  <div class="w-10 h-10 rounded-md bg-surface border border-border flex items-center justify-center shrink-0 text-sage">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-body text-label-lg text-cream" data-design-text-token="label-lg">Programming</span>
+                    <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">C, Python</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-gutter-xs">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="#proyek" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-between min-h-[44px] w-full px-gutter-lg py-2.5 rounded-full bg-cream text-on-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-butter hover:text-on-butter focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-butter">
+                  <span data-design-text-token="label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TENTANG -->
+      <section id="tentang" class="py-section-lg border-b border-border">
+        <div class="max-w-7xl mx-auto px-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-7 flex flex-col gap-gutter-md reveal-heading">
+            <span class="font-label text-label-md uppercase tracking-widest text-terracotta" data-design-text-token="label-md">ABOUT</span>
+            <h2 class="font-headline text-headline-lg text-cream text-balance" data-design-text-token="headline-lg">
+              I enjoy learning to code and building websites.
+            </h2>
+            <p class="font-body text-body-lg text-ink-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              A Software Engineering student at Universitas Kristen Satya Wacana, currently developing skills in web development and programming fundamentals.
+            </p>
+          </div>
+
+          <div class="col-span-5 flex justify-center">
+            <!-- Cream-framed Polaroid -->
+            <figure class="w-72 rounded-sm bg-cream text-on-cream p-3 pb-7 border border-border -rotate-2">
+              <div class="w-full aspect-square rounded-sm bg-surface border border-border overflow-hidden">
+                <img src="assets/images/clayy-about.jpeg" alt="Clayy at university" class="w-full h-full object-cover object-top" loading="lazy">
+              </div>
+              <figcaption class="pt-3 font-headline text-body-md text-on-cream text-center" data-design-text-token="body-md">
+                Completed 1 year of university
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- KEAHLIAN -->
+      <section id="keahlian" class="py-section-lg border-b border-border">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs reveal-heading">
+            <span class="font-label text-label-md uppercase tracking-widest text-sage" data-design-text-token="label-md">SKILLS</span>
+            <h2 class="font-headline text-headline-lg text-cream" data-design-text-token="headline-lg">Programming Languages</h2>
+          </div>
+
+          <div class="grid grid-cols-6 gap-gutter-md">
+            <!-- HTML5 -->
+            <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-md hover:border-terracotta hover:bg-surface-elevated">
+              <svg class="w-12 h-12" viewBox="0 0 128 128" aria-hidden="true">
+                <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"></path>
+                <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"></path>
+                <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"></path>
+                <path fill="#FFF" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"></path>
+              </svg>
+              <span class="font-body text-title-md text-cream" data-design-text-token="title-md">HTML</span>
+            </div>
+
+            <!-- CSS3 -->
+            <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-md hover:border-butter hover:bg-surface-elevated">
+              <svg class="w-12 h-12" viewBox="0 0 128 128" aria-hidden="true">
+                <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"></path>
+                <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"></path>
+                <path fill="#FFF" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z"></path>
+                <path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"></path>
+                <path fill="#FFF" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"></path>
+                <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z"></path>
+              </svg>
+              <span class="font-body text-title-md text-cream" data-design-text-token="title-md">CSS</span>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-md hover:border-butter hover:bg-surface-elevated">
+              <svg class="w-12 h-12" viewBox="0 0 128 128" aria-hidden="true">
+                <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"></path>
+                <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z"></path>
+              </svg>
+              <span class="font-body text-title-md text-cream" data-design-text-token="title-md">JavaScript</span>
+            </div>
+
+            <!-- PHP -->
+            <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-md hover:border-sage hover:bg-surface-elevated">
+              <svg class="w-14 h-12" viewBox="0 0 128 128" aria-hidden="true">
+                <ellipse cx="64" cy="64" rx="60" ry="32" fill="#777BB3"></ellipse>
+                <text x="64" y="73" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-weight="700" font-size="34" font-style="italic">php</text>
+              </svg>
+              <span class="font-body text-title-md text-cream" data-design-text-token="title-md">PHP</span>
+            </div>
+
+            <!-- C -->
+            <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-md hover:border-terracotta hover:bg-surface-elevated">
+              <svg class="w-12 h-12" viewBox="0 0 128 128" aria-hidden="true">
+                <path fill="#659AD2" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"></path>
+                <path fill="#03599C" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"></path>
+                <path fill="#004482" d="M117.4 33.3L64 64.2l53.3 31.1c.6-1.1.7-2.2.7-3.4V36.1c0-.9-.1-1.9-.6-2.8z"></path>
+                <path fill="#FFF" d="M64 38c-14.3 0-26 11.7-26 26s11.7 26 26 26c9.7 0 18.2-5.4 22.6-13.3l-11.2-6.5C73.1 74.3 68.8 77 64 77c-7.2 0-13-5.8-13-13s5.8-13 13-13c4.8 0 9.1 2.7 11.4 6.8l11.2-6.5C82.2 43.4 73.7 38 64 38z"></path>
+              </svg>
+              <span class="font-body text-title-md text-cream" data-design-text-token="title-md">C</span>
+            </div>
+
+            <!-- Python -->
+            <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-md hover:border-butter hover:bg-surface-elevated">
+              <svg class="w-12 h-12" viewBox="0 0 128 128" aria-hidden="true">
+                <path fill="#3776AB" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"></path>
+                <path fill="#FFD43B" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 107.751c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"></path>
+              </svg>
+              <span class="font-body text-title-md text-cream" data-design-text-token="title-md">Python</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PENGALAMAN (3 Big Folders with Polaroids peeking out) -->
+      <section id="pengalaman" class="py-section-lg border-b border-border">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs reveal-heading">
+            <span class="font-label text-label-md uppercase tracking-widest text-butter" data-design-text-token="label-md">EXPERIENCE</span>
+            <h2 class="font-headline text-headline-lg text-cream" data-design-text-token="headline-lg">Activity Archive</h2>
+            <p class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">Click a folder to open the photo gallery.</p>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-xl pt-gutter-lg">
+            <!-- Folder 1: Organisasi (Butter) -->
+            <button type="button" data-folder="organisasi" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="folder-card group text-left relative pt-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-butter rounded-xl">
+              <!-- Folder Back + Tab -->
+              <div class="relative rounded-xl bg-butter/90 border border-butter pt-gutter-lg px-gutter-lg pb-gutter-xl">
+                <div class="absolute -top-6 left-0 h-7 w-36 rounded-t-md bg-butter border-t border-x border-butter px-gutter-md flex items-center">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-butter" data-design-text-token="label-sm">01 / Archive</span>
+                </div>
+
+                <!-- Peeking Polaroids -->
+                <div class="relative h-28 flex items-end justify-center gap-gutter-sm mb-[-24px] z-10 pointer-events-none">
+                  <div class="polaroid-peek-left w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/hmpti-27-1.png" alt="HMPTI 27" class="w-full h-full object-cover"></div></div>
+                  <div class="polaroid-peek-center w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/hmpti-27-2.png" alt="HMPTI 27" class="w-full h-full object-cover"></div></div>
+                  <div class="polaroid-peek-right w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/hmpti-27-3.png" alt="HMPTI 27" class="w-full h-full object-cover"></div></div>
+                </div>
+
+                <!-- Folder Front Flap (3D opens on hover/tap) -->
+                <div class="folder-front relative z-20 rounded-lg bg-butter text-on-butter p-gutter-lg border border-on-butter/20 flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-on-butter/80" data-design-text-token="label-md">Year</span>
+                    <span class="font-label text-label-md text-on-butter/80 tabular-nums" data-design-text-token="label-md">3 Photos</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-butter" data-design-text-token="headline-md">Organization</h3>
+                  <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                    <span class="font-body text-label-lg text-on-butter" data-design-text-token="label-lg">Open Gallery</span>
+                    <span class="material-symbols-outlined text-[18px] text-on-butter" aria-hidden="true">arrow_outward</span>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            <!-- Folder 2: Kepanitiaan (Terracotta) -->
+            <button type="button" data-folder="kepanitiaan" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="folder-card group text-left relative pt-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-terracotta rounded-xl">
+              <div class="relative rounded-xl bg-terracotta/90 border border-terracotta pt-gutter-lg px-gutter-lg pb-gutter-xl">
+                <div class="absolute -top-6 left-0 h-7 w-36 rounded-t-md bg-terracotta border-t border-x border-terracotta px-gutter-md flex items-center">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-terracotta" data-design-text-token="label-sm">02 / Archive</span>
+                </div>
+
+                <div class="relative h-28 flex items-end justify-center gap-gutter-sm mb-[-24px] z-10 pointer-events-none">
+                  <div class="polaroid-peek-left w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/committee-photo-1.png" alt="Committee activity" class="w-full h-full object-cover"></div></div>
+                  <div class="polaroid-peek-center w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/committee-photo-1.png" alt="Committee activity" class="w-full h-full object-cover"></div></div>
+                  <div class="polaroid-peek-right w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/committee-photo-1.png" alt="Committee activity" class="w-full h-full object-cover"></div></div>
+                </div>
+
+                <div class="folder-front relative z-20 rounded-lg bg-terracotta text-on-terracotta p-gutter-lg border border-on-terracotta/20 flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-on-terracotta" data-design-text-token="label-md">Year</span>
+                    <span class="font-label text-label-md text-on-terracotta tabular-nums" data-design-text-token="label-md">3 Photos</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-terracotta" data-design-text-token="headline-md">Committee</h3>
+                  <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                    <span class="font-body text-label-lg text-on-terracotta" data-design-text-token="label-lg">Open Gallery</span>
+                    <span class="material-symbols-outlined text-[18px] text-on-terracotta" aria-hidden="true">arrow_outward</span>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            <!-- Folder 3: Kegiatan Kampus (Sage) -->
+            <button type="button" data-folder="kegiatan-kampus" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="folder-card group text-left relative pt-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sage rounded-xl">
+              <div class="relative rounded-xl bg-sage/90 border border-sage pt-gutter-lg px-gutter-lg pb-gutter-xl">
+                <div class="absolute -top-6 left-0 h-7 w-36 rounded-t-md bg-sage border-t border-x border-sage px-gutter-md flex items-center">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-on-sage" data-design-text-token="label-sm">03 / Archive</span>
+                </div>
+
+                <div class="relative h-28 flex items-end justify-center gap-gutter-sm mb-[-24px] z-10 pointer-events-none">
+                  <div class="polaroid-peek-left w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/observasi-sman1-salatiga.png" alt="Network observation at SMAN 1 Salatiga" class="w-full h-full object-cover"></div></div>
+                  <div class="polaroid-peek-center w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/asisten-dosen-pti.png" alt="Teaching assistant for Introduction to Information Technology" class="w-full h-full object-cover"></div></div>
+                  <div class="polaroid-peek-right w-20 h-24 rounded-sm bg-cream p-1.5 pb-4 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/observasi-umkm.png" alt="Small and medium enterprise observation" class="w-full h-full object-cover"></div></div>
+                </div>
+
+                <div class="folder-front relative z-20 rounded-lg bg-sage text-on-sage p-gutter-lg border border-on-sage/20 flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="font-label text-label-md text-on-sage/80" data-design-text-token="label-md">Year</span>
+                    <span class="font-label text-label-md text-on-sage/80 tabular-nums" data-design-text-token="label-md">3 Photos</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-sage" data-design-text-token="headline-md">Campus Activities</h3>
+                  <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                    <span class="font-body text-label-lg text-on-sage" data-design-text-token="label-lg">Open Gallery</span>
+                    <span class="material-symbols-outlined text-[18px] text-on-sage" aria-hidden="true">arrow_outward</span>
+                  </div>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROYEK -->
+      <section id="proyek" class="py-section-lg border-b border-border">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs reveal-heading">
+            <span class="font-label text-label-md uppercase tracking-widest text-terracotta" data-design-text-token="label-md">PROJECTS</span>
+            <h2 class="font-headline text-headline-lg text-cream" data-design-text-token="headline-lg">Selected Work</h2>
+          </div>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface border border-border p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+            <!-- Project Screenshot -->
+            <div class="col-span-7 project-wipe rounded-lg border border-border bg-background aspect-[16/10] overflow-hidden">
+              <img src="assets/images/chickymoy.png" alt="ChickyMoy website screenshot" class="w-full h-full object-cover object-top" loading="lazy">
+            </div>
+
+            <div class="col-span-5 flex flex-col gap-gutter-lg">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase tracking-widest text-sage" data-design-text-token="label-sm">01 / Project</span>
+                <h3 class="font-headline text-headline-lg text-cream" data-design-text-token="headline-lg">ChickyMoy</h3>
+              </header>
+              <div class="flex flex-col gap-gutter-md">
+                <p class="font-body text-body-md text-ink-muted" data-design-text-token="body-md">
+                  A small and medium-sized enterprise in Salatiga that has been operating for 3 years.
+                </p>
+                <div class="pt-gutter-sm border-t border-border flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">Technologies</span>
+                  <p class="font-body text-body-md text-cream" data-design-text-token="body-md">HTML, CSS, JavaScript, PHP</p>
+                </div>
+              </div>
+              <footer>
+                <!-- COMPONENT: button-with-icon -->
+                <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-xl py-2.5 rounded-full bg-butter text-on-butter font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-butter">
+                  <span data-design-text-token="label-lg">View Project</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- KONTAK -->
+      <section id="kontak" class="py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm reveal-heading">
+            <span class="font-label text-label-md uppercase tracking-widest text-butter" data-design-text-token="label-md">CONTACT</span>
+            <h2 class="font-display text-display-xl text-cream" data-design-text-token="display-xl">Let's Connect</h2>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg">
+            <!-- Email Copy Card -->
+            <button type="button" id="copy-email-btn" data-email="vincenttcleonlee@gmail.com" class="text-left rounded-xl bg-surface border border-border p-gutter-lg flex items-center justify-between gap-gutter-md min-h-[72px] transition-colors duration-button-fill ease-button-fill hover:bg-surface-elevated hover:border-butter focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-butter">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[24px] text-butter" aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">Email</span>
+                  <span id="copy-email-label" class="font-body text-title-md text-cream" data-design-text-token="title-md">vincenttcleonlee@gmail.com</span>
+                </div>
+              </div>
+              <span id="copy-email-status" class="font-label text-label-md px-gutter-md py-1.5 rounded-full border border-border text-ink-muted" data-design-text-token="label-md">Copy</span>
+            </button>
+
+            <!-- GitHub -->
+            <a href="https://github.com/VincentCleonLee" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-surface border border-border p-gutter-lg flex items-center justify-between gap-gutter-md min-h-[72px] transition-colors duration-button-fill ease-button-fill hover:bg-surface-elevated hover:border-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream">
+              <div class="flex items-center gap-gutter-md">
+                <svg class="w-6 h-6 fill-current text-cream" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">GitHub</span>
+                  <span class="font-body text-title-md text-cream" data-design-text-token="title-md">github.com/VincentCleonLee</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/vincentcleonlee" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-surface border border-border p-gutter-lg flex items-center justify-between gap-gutter-md min-h-[72px] transition-colors duration-button-fill ease-button-fill hover:bg-surface-elevated hover:border-sage focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sage">
+              <div class="flex items-center gap-gutter-md">
+                <svg class="w-6 h-6 fill-current text-sage" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">LinkedIn</span>
+                  <span class="font-body text-title-md text-cream" data-design-text-token="title-md">linkedin.com/in/vincentcleonlee</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-border py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Clayy — Software Engineering Student, Universitas Kristen Satya Wacana</span>
+        <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">2026</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Photo Gallery Modal for Experience Folders -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="gallery-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="gallery-modal-title" aria-describedby="gallery-modal-desc" class="w-full max-w-3xl rounded-xl bg-surface border border-border text-cream p-gutter-xl backdrop:bg-background/85">
+    <header class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-border">
+      <div class="flex flex-col gap-gutter-xs">
+        <span id="gallery-modal-tag" class="font-label text-label-sm uppercase tracking-widest text-butter" data-design-text-token="label-sm">EXPERIENCE</span>
+        <h2 id="gallery-modal-title" class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Experience Gallery</h2>
+        <p id="gallery-modal-desc" class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Polaroid documentation collection.</p>
+      </div>
+      <button id="gallery-modal-close" type="button" aria-label="Close gallery" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-background text-cream hover:bg-cream hover:text-on-cream transition-colors duration-button-fill">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+
+    <div id="gallery-modal-grid" class="grid grid-cols-3 gap-gutter-lg py-gutter-xl">
+      <!-- Populated dynamically via JS -->
+    </div>
+
+    <footer class="flex justify-end pt-gutter-md border-t border-border">
+      <button id="gallery-modal-done" type="button" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full border border-border text-cream font-body text-label-lg hover:bg-cream hover:text-on-cream transition-colors duration-button-fill">
+        <span data-design-text-token="label-lg">Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  
+  
+  
+  
+
+
+</template>
+<template id="tpl-mobile">
+  <div class="min-h-[884px] w-full overflow-x-clip flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- MOBILE NAVBAR ("Clayy" left + "Menu" button right, tap target >= 44px) -->
+    <header class="sticky top-0 z-40 bg-background/95 border-b border-border">
+      <div class="px-page-mobile h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#beranda" class="font-headline text-headline-sm text-cream tracking-tight min-h-[44px] inline-flex items-center">
+          <span data-design-text-token="headline-sm">Clay's Portfolio</span>
+        </a>
+
+        <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full border border-border bg-surface text-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu</span>
+          <span data-design-text-token="label-lg">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- MOBILE HERO (Order: 1. Photo, 2. Name, 3. Buttons, 4. Stats, 5. Panel) -->
+      <section id="beranda" class="px-page-mobile pt-gutter-lg pb-section-sm border-b border-border flex flex-col gap-gutter-lg">
+
+        <!-- 1. Circular Photo -->
+        <div class="relative flex flex-col items-center justify-center">
+          <div class="portrait-warm-glow absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+          <div class="relative z-10 aspect-square w-64 rounded-full overflow-hidden border-4 border-background shadow-none">
+            <img src="assets/images/clayy-profile.jpg" alt="Portrait of Vincent Cleon Lee" class="w-full h-full object-cover object-center" loading="eager">
+          </div>
+        </div>
+
+        <!-- 2. Name + Role + Socials + Location -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md uppercase tracking-widest text-butter" data-design-text-token="label-md">HELLO, I'M</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display font-bold text-[clamp(2.75rem,15vw,4.5rem)] leading-none tracking-[-0.025em] py-gutter-xs text-cream" aria-label="Vincent Cleon Lee">
+            <span class="block whitespace-nowrap"><span class="letter-char">V</span><span class="letter-char">i</span><span class="letter-char">n</span><span class="letter-char">c</span><span class="letter-char">e</span><span class="letter-char">n</span><span class="letter-char">t</span></span>
+            <span class="block whitespace-nowrap"><span class="letter-char">C</span><span class="letter-char">l</span><span class="letter-char">e</span><span class="letter-char">o</span><span class="letter-char">n</span></span>
+            <span class="block whitespace-nowrap"><span class="letter-char">L</span><span class="letter-char">e</span><span class="letter-char">e</span></span>
+          </h1>
+          <p class="font-body text-title-md text-ink-muted" data-design-text-token="title-md">Clayy • Software Engineering Student • UKSW</p>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Connect:</span>
+              <a href="https://www.linkedin.com/in/vincentcleonlee" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Vincent Cleon Lee" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-surface text-cream">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+              </a>
+              <a href="#kontak" aria-label="Instagram Clayy" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-surface text-cream">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+              </a>
+            </div>
+            <div class="inline-flex items-center gap-gutter-xs text-ink-muted">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+              <span class="font-body text-body-sm" data-design-text-token="body-sm">City</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Buttons -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <!-- COMPONENT: button-secondary -->
+            <a href="#tentang" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-2.5 rounded-full bg-cream text-on-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-butter">
+              <span data-design-text-token="label-lg">About Me</span>
+            </a>
+            <!-- COMPONENT: button-primary -->
+            <a href="#kontak" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-2.5 rounded-full bg-butter text-on-butter font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream">
+              <span data-design-text-token="label-lg">CV</span>
+            </a>
+          </div>
+          <!-- COMPONENT: button-outline -->
+          <a href="#proyek" data-component-id="button-outline" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center min-h-[44px] w-full px-gutter-lg py-2.5 rounded-full border border-border bg-transparent text-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream hover:text-on-cream">
+            <span data-design-text-token="label-lg">Portfolio</span>
+          </a>
+        </div>
+
+        <!-- 4. Stats -->
+        <div class="grid grid-cols-[1.4fr_0.6fr] gap-gutter-md py-gutter-md border-y border-border">
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-cream tabular-nums" data-design-text-token="headline-md"><span data-count-ipk="3.95">3,95</span> / 4,00</span>
+            <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">GPA</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-cream tabular-nums" data-design-text-token="headline-md">1</span>
+            <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Projects</span>
+          </div>
+        </div>
+
+        <!-- 5. Panel Spesialisasi -->
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-surface border border-border p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-1 rounded-full bg-background border border-border font-label text-label-sm uppercase tracking-widest text-butter" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">code</span>
+              <span>SPECIALIZATION</span>
+            </span>
+            <h2 class="font-headline text-headline-sm text-cream pt-gutter-xs" data-design-text-token="headline-sm">Main Focus</h2>
+            <p class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Learning to build websites and applications.</p>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="rounded-lg bg-background border border-border p-gutter-md flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-surface border border-border flex items-center justify-center shrink-0 text-butter">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">web</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-body text-label-lg text-cream" data-design-text-token="label-lg">Frontend</span>
+                <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">HTML, CSS, JavaScript</span>
+              </div>
+            </div>
+            <div class="rounded-lg bg-background border border-border p-gutter-md flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-surface border border-border flex items-center justify-center shrink-0 text-terracotta">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dns</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-body text-label-lg text-cream" data-design-text-token="label-lg">Backend</span>
+                <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">PHP</span>
+              </div>
+            </div>
+            <div class="rounded-lg bg-background border border-border p-gutter-md flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded-md bg-surface border border-border flex items-center justify-center shrink-0 text-sage">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-body text-label-lg text-cream" data-design-text-token="label-lg">Programming</span>
+                <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">C, Python</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#proyek" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-between min-h-[44px] w-full px-gutter-lg py-2.5 rounded-full bg-cream text-on-cream font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-butter">
+            <span data-design-text-token="label-lg">View Project</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </article>
+      </section>
+
+      <!-- TENTANG -->
+      <section id="tentang" class="px-page-mobile py-section-sm border-b border-border flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm reveal-heading">
+          <span class="font-label text-label-md uppercase tracking-widest text-terracotta" data-design-text-token="label-md">ABOUT</span>
+          <h2 class="font-headline text-headline-lg-mobile text-cream text-balance" data-design-text-token="headline-lg-mobile">
+            I enjoy learning to code and building websites.
+          </h2>
+          <p class="font-body text-body-md text-ink-muted text-pretty" data-design-text-token="body-md">
+            A Software Engineering student at Universitas Kristen Satya Wacana, currently developing skills in web development and programming fundamentals.
+          </p>
+        </div>
+
+        <div class="flex justify-center pt-gutter-sm">
+          <figure class="w-64 rounded-sm bg-cream text-on-cream p-2.5 pb-6 border border-border -rotate-1">
+            <div class="w-full aspect-square rounded-sm bg-surface border border-border overflow-hidden">
+              <img src="assets/images/clayy-about.jpeg" alt="Clayy at university" class="w-full h-full object-cover object-top" loading="lazy">
+            </div>
+            <figcaption class="pt-2.5 font-headline text-body-md text-on-cream text-center" data-design-text-token="body-md">
+              Completed 1 year of university
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- KEAHLIAN (2 columns on mobile) -->
+      <section id="keahlian" class="px-page-mobile py-section-sm border-b border-border flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs reveal-heading">
+          <span class="font-label text-label-md uppercase tracking-widest text-sage" data-design-text-token="label-md">SKILLS</span>
+          <h2 class="font-headline text-headline-lg-mobile text-cream" data-design-text-token="headline-lg-mobile">Programming Languages</h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <!-- HTML5 -->
+          <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+            <svg class="w-11 h-11" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"></path>
+              <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"></path>
+              <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"></path>
+              <path fill="#FFF" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"></path>
+            </svg>
+            <span class="font-body text-title-md text-cream" data-design-text-token="title-md">HTML</span>
+          </div>
+
+          <!-- CSS3 -->
+          <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+            <svg class="w-11 h-11" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"></path>
+              <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"></path>
+              <path fill="#FFF" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z"></path>
+              <path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"></path>
+              <path fill="#FFF" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"></path>
+              <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z"></path>
+            </svg>
+            <span class="font-body text-title-md text-cream" data-design-text-token="title-md">CSS</span>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+            <svg class="w-11 h-11" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"></path>
+              <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z"></path>
+            </svg>
+            <span class="font-body text-title-md text-cream" data-design-text-token="title-md">JavaScript</span>
+          </div>
+
+          <!-- PHP -->
+          <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+            <svg class="w-12 h-11" viewBox="0 0 128 128" aria-hidden="true">
+              <ellipse cx="64" cy="64" rx="60" ry="32" fill="#777BB3"></ellipse>
+              <text x="64" y="73" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-weight="700" font-size="34" font-style="italic">php</text>
+            </svg>
+            <span class="font-body text-title-md text-cream" data-design-text-token="title-md">PHP</span>
+          </div>
+
+          <!-- C -->
+          <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+            <svg class="w-11 h-11" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#659AD2" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"></path>
+              <path fill="#03599C" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"></path>
+              <path fill="#004482" d="M117.4 33.3L64 64.2l53.3 31.1c.6-1.1.7-2.2.7-3.4V36.1c0-.9-.1-1.9-.6-2.8z"></path>
+              <path fill="#FFF" d="M64 38c-14.3 0-26 11.7-26 26s11.7 26 26 26c9.7 0 18.2-5.4 22.6-13.3l-11.2-6.5C73.1 74.3 68.8 77 64 77c-7.2 0-13-5.8-13-13s5.8-13 13-13c4.8 0 9.1 2.7 11.4 6.8l11.2-6.5C82.2 43.4 73.7 38 64 38z"></path>
+            </svg>
+            <span class="font-body text-title-md text-cream" data-design-text-token="title-md">C</span>
+          </div>
+
+          <!-- Python -->
+          <div class="skill-tile rounded-xl bg-surface border border-border p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm">
+            <svg class="w-11 h-11" viewBox="0 0 128 128" aria-hidden="true">
+              <path fill="#3776AB" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"></path>
+              <path fill="#FFD43B" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 107.751c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"></path>
+            </svg>
+            <span class="font-body text-title-md text-cream" data-design-text-token="title-md">Python</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PENGALAMAN (1 column on mobile) -->
+      <section id="pengalaman" class="px-page-mobile py-section-sm border-b border-border flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs reveal-heading">
+          <span class="font-label text-label-md uppercase tracking-widest text-butter" data-design-text-token="label-md">EXPERIENCE</span>
+          <h2 class="font-headline text-headline-lg-mobile text-cream" data-design-text-token="headline-lg-mobile">Activity Archive</h2>
+          <p class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Tap a folder to open the photo gallery.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-xl pt-gutter-sm">
+          <!-- Folder 1: Organisasi -->
+          <button type="button" data-folder="organisasi" class="folder-card text-left relative pt-8 min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-butter rounded-xl">
+            <div class="relative rounded-xl bg-butter/90 border border-butter pt-gutter-md px-gutter-md pb-gutter-lg">
+              <div class="absolute -top-6 left-0 h-7 w-32 rounded-t-md bg-butter px-gutter-md flex items-center">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-butter" data-design-text-token="label-sm">01 / Archive</span>
+              </div>
+              <div class="relative h-24 flex items-end justify-center gap-gutter-sm mb-[-20px] z-10 pointer-events-none">
+                <div class="polaroid-peek-left w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/hmpti-27-1.png" alt="HMPTI 27" class="w-full h-full object-cover"></div></div>
+                <div class="polaroid-peek-center w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/hmpti-27-2.png" alt="HMPTI 27" class="w-full h-full object-cover"></div></div>
+                <div class="polaroid-peek-right w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/hmpti-27-3.png" alt="HMPTI 27" class="w-full h-full object-cover"></div></div>
+              </div>
+              <div class="folder-front relative z-20 rounded-lg bg-butter text-on-butter p-gutter-md border border-on-butter/20 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-on-butter/80" data-design-text-token="label-md">Year</span>
+                  <span class="font-label text-label-md text-on-butter/80 tabular-nums" data-design-text-token="label-md">3 Photos</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-butter" data-design-text-token="headline-sm">Organization</h3>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="font-body text-label-lg text-on-butter" data-design-text-token="label-lg">Open Gallery</span>
+                  <span class="material-symbols-outlined text-[18px] text-on-butter" aria-hidden="true">arrow_outward</span>
+                </div>
+              </div>
+            </div>
+          </button>
+
+          <!-- Folder 2: Kepanitiaan -->
+            <div class="relative rounded-xl bg-terracotta/90 border border-terracotta pt-gutter-md px-gutter-md pb-gutter-lg">
+              <div class="absolute -top-6 left-0 h-7 w-32 rounded-t-md bg-terracotta px-gutter-md flex items-center">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-terracotta" data-design-text-token="label-sm">02 / Archive</span>
+              </div>
+              <div class="relative h-24 flex items-end justify-center gap-gutter-sm mb-[-20px] z-10 pointer-events-none">
+                <div class="polaroid-peek-left w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/committee-photo-1.png" alt="Committee activity" class="w-full h-full object-cover"></div></div>
+                <div class="polaroid-peek-center w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/committee-photo-1.png" alt="Committee activity" class="w-full h-full object-cover"></div></div>
+                <div class="polaroid-peek-right w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/committee-photo-1.png" alt="Committee activity" class="w-full h-full object-cover"></div></div>
+              </div>
+              <div class="folder-front relative z-20 rounded-lg bg-terracotta text-on-terracotta p-gutter-md border border-on-terracotta/20 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-on-terracotta" data-design-text-token="label-md">Year</span>
+                  <span class="font-label text-label-md text-on-terracotta tabular-nums" data-design-text-token="label-md">3 Photos</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-terracotta" data-design-text-token="headline-sm">Committee</h3>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="font-body text-label-lg text-on-terracotta" data-design-text-token="label-lg">Open Gallery</span>
+                  <span class="material-symbols-outlined text-[18px] text-on-terracotta" aria-hidden="true">arrow_outward</span>
+                </div>
+              </div>
+            </div>
+          </button>
+
+          <!-- Folder 3: Kegiatan Kampus -->
+          <button type="button" data-folder="kegiatan-kampus" class="folder-card text-left relative pt-8 min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-sage rounded-xl">
+            <div class="relative rounded-xl bg-sage/90 border border-sage pt-gutter-md px-gutter-md pb-gutter-lg">
+              <div class="absolute -top-6 left-0 h-7 w-32 rounded-t-md bg-sage px-gutter-md flex items-center">
+                <span class="font-label text-label-sm uppercase tracking-wider text-on-sage" data-design-text-token="label-sm">03 / Archive</span>
+              </div>
+              <div class="relative h-24 flex items-end justify-center gap-gutter-sm mb-[-20px] z-10 pointer-events-none">
+                <div class="polaroid-peek-left w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/observasi-sman1-salatiga.png" alt="Network observation at SMAN 1 Salatiga" class="w-full h-full object-cover"></div></div>
+                <div class="polaroid-peek-center w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/asisten-dosen-pti.png" alt="Teaching assistant for Introduction to Information Technology" class="w-full h-full object-cover"></div></div>
+                <div class="polaroid-peek-right w-16 h-20 rounded-sm bg-cream p-1 pb-3 border border-border"><div class="w-full h-full rounded-sm overflow-hidden"><img src="assets/images/observasi-umkm.png" alt="Small and medium enterprise observation" class="w-full h-full object-cover"></div></div>
+              </div>
+              <div class="folder-front relative z-20 rounded-lg bg-sage text-on-sage p-gutter-md border border-on-sage/20 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-on-sage/80" data-design-text-token="label-md">Year</span>
+                  <span class="font-label text-label-md text-on-sage/80 tabular-nums" data-design-text-token="label-md">3 Photos</span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-on-sage" data-design-text-token="headline-sm">Campus Activities</h3>
+                <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+                  <span class="font-body text-label-lg text-on-sage" data-design-text-token="label-lg">Open Gallery</span>
+                  <span class="material-symbols-outlined text-[18px] text-on-sage" aria-hidden="true">arrow_outward</span>
+                </div>
+              </div>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- PROYEK -->
+      <section id="proyek" class="px-page-mobile py-section-sm border-b border-border flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs reveal-heading">
+          <span class="font-label text-label-md uppercase tracking-widest text-terracotta" data-design-text-token="label-md">PROJECTS</span>
+          <h2 class="font-headline text-headline-lg-mobile text-cream" data-design-text-token="headline-lg-mobile">Selected Work</h2>
+        </div>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface border border-border p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="project-wipe rounded-lg border border-border bg-background aspect-[16/10] overflow-hidden">
+            <img src="assets/images/chickymoy.png" alt="ChickyMoy website screenshot" class="w-full h-full object-cover object-top" loading="lazy">
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase tracking-widest text-sage" data-design-text-token="label-sm">01 / Project</span>
+              <h3 class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">ChickyMoy</h3>
+            </header>
+            <p class="font-body text-body-md text-ink-muted text-balance" data-design-text-token="body-md">
+              A small and medium-sized enterprise in Salatiga that has been operating for 3 years.
+            </p>
+            <div class="pt-gutter-sm border-t border-border flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">Technologies</span>
+              <p class="font-body text-body-md text-cream" data-design-text-token="body-md">HTML, CSS, JavaScript, PHP</p>
+            </div>
+            <footer>
+              <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] w-full px-gutter-lg py-2.5 rounded-full bg-butter text-on-butter font-body text-label-lg transition-colors duration-button-fill ease-button-fill hover:bg-cream">
+                <span data-design-text-token="label-lg">View Project</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+              </button>
+            </footer>
+          </div>
+        </article>
+      </section>
+
+      <!-- KONTAK -->
+      <section id="kontak" class="px-page-mobile py-section-sm flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs reveal-heading">
+          <span class="font-label text-label-md uppercase tracking-widest text-butter" data-design-text-token="label-md">CONTACT</span>
+          <h2 class="font-display text-display-xl-mobile text-cream" data-design-text-token="display-xl-mobile">Let's Connect</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <button type="button" id="copy-email-btn" data-email="vincenttcleonlee@gmail.com" class="text-left rounded-xl bg-surface border border-border p-gutter-md flex items-center justify-between gap-gutter-sm min-h-[64px]">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[22px] text-butter" aria-hidden="true">mail</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">Email</span>
+                <span class="font-body text-title-md text-cream" data-design-text-token="title-md">vincenttcleonlee@gmail.com</span>
+              </div>
+            </div>
+            <span id="copy-email-status" class="font-label text-label-md px-gutter-md py-1.5 rounded-full border border-border text-ink-muted" data-design-text-token="label-md">Copy</span>
+          </button>
+
+          <a href="https://github.com/VincentCleonLee" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-surface border border-border p-gutter-md flex items-center justify-between gap-gutter-sm min-h-[64px]">
+            <div class="flex items-center gap-gutter-md">
+              <svg class="w-5 h-5 fill-current text-cream" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">GitHub</span>
+                <span class="font-body text-title-md text-cream" data-design-text-token="title-md">github.com/VincentCleonLee</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/vincentcleonlee" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-surface border border-border p-gutter-md flex items-center justify-between gap-gutter-sm min-h-[64px]">
+            <div class="flex items-center gap-gutter-md">
+              <svg class="w-5 h-5 fill-current text-sage" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm uppercase tracking-wider text-ink-muted" data-design-text-token="label-sm">LinkedIn</span>
+                <span class="font-body text-title-md text-cream" data-design-text-token="title-md">linkedin.com/in/vincentcleonlee</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-ink-muted" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-border px-page-mobile py-gutter-lg flex flex-col gap-gutter-xs">
+      <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Clayy — Software Engineering Student, UKSW</span>
+      <span class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">2026</span>
+    </footer>
+
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <!-- COMPONENT: modal-drawer -->
+  <dialog id="mobile-menu-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="w-[calc(100%-32px)] max-w-sm rounded-xl bg-surface border border-border text-cream p-gutter-lg backdrop:bg-background/85">
+    <header class="flex items-center justify-between pb-gutter-md border-b border-border">
+      <h2 id="mobile-drawer-title" class="font-headline text-headline-sm text-cream" data-design-text-token="headline-sm">Menu</h2>
+      <button id="mobile-menu-close" type="button" aria-label="Close menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-background text-cream">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-gutter-xs py-gutter-md">
+      <a href="#beranda" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-full text-cream font-body text-body-md hover:bg-surface-elevated">Home</a>
+      <a href="#tentang" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-full text-cream font-body text-body-md hover:bg-surface-elevated">About</a>
+      <a href="#keahlian" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-full text-cream font-body text-body-md hover:bg-surface-elevated">Skills</a>
+      <a href="#pengalaman" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-full text-cream font-body text-body-md hover:bg-surface-elevated">Experience</a>
+      <a href="#proyek" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-full text-cream font-body text-body-md hover:bg-surface-elevated">Projects</a>
+      <a href="#kontak" class="mobile-nav-link min-h-[44px] flex items-center px-gutter-md rounded-full text-cream font-body text-body-md hover:bg-surface-elevated">Contact</a>
+    </nav>
+    <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-border">
+      <a href="#kontak" class="mobile-nav-link inline-flex items-center justify-center min-h-[44px] rounded-full bg-butter text-on-butter font-body text-label-lg">CV</a>
+      <a href="#proyek" class="mobile-nav-link inline-flex items-center justify-center min-h-[44px] rounded-full border border-border text-cream font-body text-label-lg">Portfolio</a>
+    </div>
+  </dialog>
+
+  <!-- Photo Gallery Modal for Experience Folders -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="gallery-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="gallery-modal-title" aria-describedby="gallery-modal-desc" class="w-[calc(100%-32px)] max-w-md rounded-xl bg-surface border border-border text-cream p-gutter-lg backdrop:bg-background/85">
+    <header class="flex items-start justify-between gap-gutter-sm pb-gutter-md border-b border-border">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm uppercase tracking-widest text-butter" data-design-text-token="label-sm">EXPERIENCE</span>
+        <h2 id="gallery-modal-title" class="font-headline text-headline-sm text-cream" data-design-text-token="headline-sm">Experience Gallery</h2>
+        <p id="gallery-modal-desc" class="font-body text-body-sm text-ink-muted" data-design-text-token="body-sm">Polaroid documentation collection.</p>
+      </div>
+      <button id="gallery-modal-close" type="button" aria-label="Close gallery" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-border bg-background text-cream shrink-0">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+
+    <div id="gallery-modal-grid" class="grid grid-cols-1 gap-gutter-md py-gutter-lg">
+      <!-- Populated dynamically via JS -->
+    </div>
+
+    <footer class="flex justify-end pt-gutter-md border-t border-border">
+      <button id="gallery-modal-done" type="button" class="inline-flex items-center justify-center min-h-[44px] w-full rounded-full border border-border text-cream font-body text-label-lg">
+        <span data-design-text-token="label-lg">Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  
+  
+  
+  
+
+
+</template>
+<script>
+/* >= 1024px memakai tata letak desktop, di bawahnya tata letak ringkas.
+   Hanya satu yang dipasang, jadi ID tidak bentrok. */
+(function () {
+  var mq = window.matchMedia('(min-width: 1024px)');
+  var tpl = document.getElementById(mq.matches ? 'tpl-desktop' : 'tpl-mobile');
+  document.getElementById('app').appendChild(tpl.content.cloneNode(true));
+  mq.addEventListener('change', function () { location.reload(); });
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
